@@ -16,6 +16,12 @@ fn main() {
     // You can optionally experiment here.
 }
 
+fn calculate_price_of_apples(quantity: u64) -> u64 {
+    let change_point = 40;
+    let price = if quantity > change_point { 1 } else { 2 };
+    quantity * price
+}
+
 // Don't change the tests!
 #[cfg(test)]
 mod tests {
